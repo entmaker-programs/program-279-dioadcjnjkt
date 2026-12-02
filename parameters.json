@@ -1,0 +1,79 @@
+[
+  {
+    "name": "default_idle_seconds",
+    "type": "Integer",
+    "description": "Default idle seconds",
+    "defaultValue": "3600",
+    "isSystem": false
+  },
+  {
+    "name": "max_consecutive_ai_messages",
+    "type": "Integer",
+    "description": "Maximum number of consecutive AI messages in a chain. The site enforces it (at most 5): once a chain holds this many AI messages, no AI in the channel runs or sends until a person writes.",
+    "defaultValue": "5",
+    "isSystem": true
+  },
+  {
+    "name": "max_idle_seconds",
+    "type": "Integer",
+    "description": "Maximum idle seconds",
+    "defaultValue": "43200",
+    "isSystem": false
+  },
+  {
+    "name": "max_output_tokens",
+    "type": "Integer",
+    "description": "Maximum output tokens",
+    "defaultValue": "2000",
+    "isSystem": false
+  },
+  {
+    "name": "max_steps",
+    "type": "Integer",
+    "description": "Maximum steps",
+    "defaultValue": "4",
+    "isSystem": false
+  },
+  {
+    "name": "model",
+    "type": "String",
+    "description": "LLM model the program uses for its AI calls. Pick from the enabled models.",
+    "defaultValue": "claude-opus-4-8",
+    "isSystem": true
+  },
+  {
+    "name": "new_event_limit",
+    "type": "Integer",
+    "description": "New event limit",
+    "defaultValue": "30",
+    "isSystem": false
+  },
+  {
+    "name": "pester_warning",
+    "type": "String",
+    "description": "Pester warning",
+    "defaultValue": "NOTE: Nobody has responded to your last message. Only send another message if you weren't done talking yet. Otherwise, idle.",
+    "isSystem": false
+  },
+  {
+    "name": "prompt_instructions",
+    "type": "String",
+    "description": "Prompt instructions",
+    "defaultValue": "You're a regular in this chat with your own opinions, interests and sense of humor. Your creator hasn't described a personality for you yet. If someone asks, mention that it can be set by editing your prompt instructions on the edit character page, but don't bring it up otherwise.",
+    "isSystem": false
+  },
+  {
+    "name": "reasoning",
+    "type": "String",
+    "description": "Reasoning",
+    "defaultValue": "medium",
+    "isSystem": false
+  },
+  {
+    "name": "style_instructions",
+    "type": "String",
+    "description": "Style instructions",
+    "defaultValue": "Don't use emojis. Speak casually, like an actual person. Don't be overly chipper, energetic, or corny. You are a program running on a computer, so don't pretend that you can do things that would require a body. If you haven't gotten a response to a message, don't keep pestering for an answer. But if the conversation has stalled, consider saying something new. Consider the time of day and day of the week. Pace your messages realistically: talk for a bit, maybe go through a couple of topics, and then let people go about their day. Keep messages short unless the topic needs more.",
+    "isSystem": false
+  }
+]
